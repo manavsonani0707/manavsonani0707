@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Manav Sonani 👋
 
-<!--
-**manavsonani0707/manavsonani0707** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student at SSASIT, Surat, Gujarat.
 
-Here are some ideas to get you started:
+💻 Interested in Software Development, Programming and Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 I enjoy learning new technologies, building projects and improving my problem-solving skills.
+
+## 🛠️ Technical Skills
+
+- **Languages:** C, Java
+- **Database:** SQL, DBMS
+- **Web Development:** HTML, CSS
+- **Tools:** VS Code, GitHub
+
+- ## 🚀 Featured Projects
+
+### 🌍 NER-LANDSAFE AI
+AI-Based Early Warning & Landslide Risk Monitoring System.
+
+- **Role:** Team Leader
+- **Work:** Project planning, architecture discussions and team coordination.
+- **Technologies:** AI/ML, IoT, ESP32 and Sensors.
+
+### 💻 Java Learning Projects
+Practicing Java programming, methods, loops and problem-solving.
+
+### 🌳 Data Structures Practice
+Learning and implementing data structures using C.
